@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basketball Scoreboard</title>
+  </head>
+  <body>
+  <div class="container">
+    <div class="column">
+      <h3>HOME</h3>
+      <h3>GUEST</h3>
+    </div>
+    <div class="scoreboard">
+      <h2 id="score-home">0</h2>
+      <h2 id="score-guest">0</h2>
+    </div>
+    <div class="score-button">
+      <div class="button-home">
+        <button id="home-plus-one">+1</button>
+        <button id="home-plus-two">+2</button>
+        <button id="home-plus-three">+3</button>
+      </div>
+      <div class="button-guest">
+        <button id="guest-plus-one">+1</button>
+        <button id="guest-plus-two">+2</button>
+        <button id="guest-plus-three">+3</button>
+      </div>
+    </div>
+    <button class="btn-newgame" id="new-game">
+      START A NEW GAME
+    </button>
+  </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

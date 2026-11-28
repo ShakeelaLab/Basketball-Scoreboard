@@ -1,0 +1,80 @@
+@font-face {
+  font-family: "CursedTimer";
+  src: url("CursedTimerUlil-Aznm.ttf") format("truetype");
+}
+
+body {
+  margin: 50px;
+  text-align: center;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: space-around;
+}
+
+.container {
+  background-color: #1B244A;
+  width: 575px;
+  height: 400px;
+}
+
+.column {
+  display: flex;
+  justify-content: space-around;
+}
+
+
+.container h3 {
+  color: #EEEEEE;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  font-size: 40px;
+}
+
+#score-home, #score-guest {
+  font-family: "CursedTimer", sans-serif;
+  background: #0a0001;
+  color: #F94F6D;
+  font-size: 90px;
+  width: 120px;
+  height: 120px;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 30px 0 30px;
+  border-radius: 10px;
+}
+
+.score-button button {
+  border: 2px solid #9AABD8;
+  background-color: #1B244A;
+  color: #9AABD8;
+  margin-top: 20px;
+  font-family: "CursedTimer", sans-serif;
+  padding: 10px;
+  border-radius: 5px;
+  margin-left: 5px;
+}
+
+.score-button {
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+}
+
+.btn-newgame {
+  margin-top: 20px;
+  background: #0a0001;
+  color: #F94F6D;
+  font-family: "CursedTimer", sans-serif;
+  padding: 10px 20px 5px 20px;
+  border: none;
+  border-radius: 5px;
+}
+
+#score-home.highlight,
+#score-guest.highlight {
+  color: #FCD34D;
+}
